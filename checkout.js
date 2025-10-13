@@ -8,6 +8,14 @@ const checkOutBtn = document.getElementById('checkoutBtn');
 
 tg.expand();
 
+const userId = tg.initDataUnsafe?.start_param;
+
+  console.log("Deep link userId:", userId);
+
+  if (!userId) {
+    alert("❌ userId параметрі келмеді");
+  }
+
 checkOutBtn.addEventListener('click', () => {
     const name = nameInput.value;
     const email = emailInput.value;
